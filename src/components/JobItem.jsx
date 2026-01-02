@@ -4,7 +4,7 @@ import React from 'react'
 export default function JobItem() {
     const textStyle ="text-gray-500 text-sm"
   return (
-   <div className="relative bg-white rounded-2xl shadow-[0_4px_6px_rgba(75,75,75,0.45)] p-4 w-full px-8 mt-4">
+   <div className="relative bg-white rounded-2xl shadow-[0_4px_6px_rgba(75,75,75,0.45)] p-15 w-full px-8 mt-4">
 
       {/* Left Accent */}
       <div className="absolute left-0 top-0 h-full w-4 bg-green-700 rounded-l-2xl"></div>

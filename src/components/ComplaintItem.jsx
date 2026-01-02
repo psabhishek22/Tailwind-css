@@ -6,11 +6,11 @@ export default function ComplaintItem() {
     const textStyle ="text-gray-500 text-sm"
   return (
     <div>
-    <div className="bg-[#1a1c24] text-white p-4 pt-4 flex justify-between items-center shrink-0">
+    <div className="bg-gray-800 text-white p-4 pt-4 flex justify-between items-center shrink-0">
                 <button className="text-white hover:opacity-80 transition-opacity">
-                    <IoChevronBackCircleOutline size={35}/>
+                    <IoChevronBackCircleOutline size={25}/>
                 </button>
-                <h1 className="text-lg font-bold tracking-widest uppercase">Jobs</h1>
+                <h1 className="text-md font-bold tracking-widest uppercase absolute left-15">Jobs</h1>
                 <div className="flex gap-4">
                     <IoOptionsOutline size={24} className="cursor-pointer" />
                     <IoSearch size={24} className="cursor-pointer" />

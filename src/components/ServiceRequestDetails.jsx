@@ -10,7 +10,7 @@ export default function ServiceRequestDetails() {
   return (
     
     <div className='bg-gray-300 min-h-screen'>
-        <div className="bg-[#1a1c24] text-white p-4 pt-4 flex items-center gap-2">
+        <div className="bg-gray-800 text-white p-4 pt-4 flex items-center gap-2">
                 {/* Back Button Circle */}
                 <button className=" border-gray-500 rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors"><IoChevronBackCircleOutline size={25}/></button>
                 

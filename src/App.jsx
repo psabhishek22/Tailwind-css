@@ -13,19 +13,22 @@ import JobLists from './components/JobList.jsx'
 import ServiceRequestDetails from './components/ServiceRequestDetails.jsx'
 import ComplaintItem from './components/ComplaintItem.jsx'
 import ServiceRequest from './components/ServiceRequest.jsx'
+import AlertModel from './components/AlertModel.jsx'
+import pratice from './components/pratice.jsx'
 import './App.css'
 
 function App() {
   return (
     <div>
-      <Ereciept />
-      {/*                 page 25*/}
+      <JobLists />
+      {/*<Ereciept />                 page 25*/}
       {/*<ReviewForm />               Page 26*/}
       {/*<ReviewList />               page 27*/}
-      {/*<JobLists />                 page 28*/}
+      {/*                 page 28*/}
       {/*<ServiceRequest />           page 29*/}
       {/*<ServiceRequestDetails />    page 30*/}
       {/*<ComplaintItem />            page 31*/}
+      {/*<AlertModel />               page 32*/}
       {/*<Search />*/}
       {/*<Banner />*/}
       {/*<CategoryList />*/}

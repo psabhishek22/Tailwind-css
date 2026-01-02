@@ -13,11 +13,11 @@ export default function Ereciept() {
     <div className="relative"> {/* Added relative to contain absolute dropdown */}
       
       {/* Header Section */}
-      <div className="bg-[#1a1c24] text-white p-4 pt-4 flex justify-between items-center shrink-0 relative">
+      <div className="bg-gray-800 text-white p-4 pt-4 flex justify-between items-center shrink-0 relative">
         <button className="text-white hover:opacity-80 transition-opacity">
           <IoChevronBackCircleOutline size={25}/>
         </button>
-        <h1 className="text-ms font-bold tracking-widest uppercase">Ereciept</h1>
+        <h1 className="text-ms font-bold tracking-widest uppercase absolute left-15">Ereciept</h1>
         
         {/* Updated Options Button with Click Handler */}
         <div className="relative">
@@ -61,9 +61,9 @@ export default function Ereciept() {
           <InfoRow field={"Price"} field_name={`$55.00`}/> 
           <InfoRow field={"Date"} field_name={`Nov 20,2023 / 15:45`}/> 
           
-          <div className="flex justify-between mb-4">
-            <span className="font-semibold text-xs">status</span> 
-            <span className="text-black text-xs">
+          <div className="flex justify-between mb-4 w-[50%] mx-auto px-4">
+            <span className="font-semibold text-md">status</span> 
+            <span className="text-black text-md">
               <button className='bg-green-800 px-4 py-0.5 text-white'>Paid</button>
             </span>
           </div>
@@ -96,9 +96,9 @@ const DropdownItem = ({ icon, label }) => {
 
 const InfoRow = ({field, field_name}) => {
   return (
-    <div className="flex justify-between mb-4">
-      <span className="font-semibold text-xs">{field}</span>
-      <span className="text-black text-xs">{field_name}</span>
+    <div className="flex justify-between text-center items-center mb-6 w-[50%] mx-auto px-4">
+      <span className="font-semibold text-md">{field}</span>
+      <span className="text-black text-md">{field_name}</span>
     </div>
   )
 }

@@ -8,10 +8,10 @@ export default function BookingHeader() {
     /* 1. Main Container to hold everything */
     <div className="min-h-screen bg-gray-200 font-sans">
       
-      {/* 2. Added Header (Item 4) */}
-      <div className="bg-[#1a1c24] text-white p-4 pt-10 flex items-center gap-4">
-        <button className="w-10 h-10 border border-gray-600 rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors">
-          <ChevronLeft size={20} />
+      {/* 2. Added Header */}
+      <div className="bg-gray-800 text-white p-4 pt-4 flex items-center gap-4">
+        <button className="border border-gray-600 rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors">
+          <ChevronLeft size={25} />
         </button>
         <h1 className="text-sm font-bold tracking-widest uppercase">
           Service Details
@@ -105,7 +105,7 @@ export default function BookingHeader() {
         </div>
       </div>
       {/* 4. Your Original Code Logic (ends here) */}
-      <button className="mt-5 w-full bg-gray-900 hover:bg-gray-800 text-white py-2 rounded-full flex justify-center px-6 relative">
+      <button className="mt-5 w-full bg-gray-800 hover:bg-gray-800 text-white py-2 rounded-full flex justify-center px-6 relative">
        Completed
         </button>
 
